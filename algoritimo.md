@@ -1,0 +1,1 @@
+Algoritmo é um conjunto de regras e procedimentos que se tem um período finito caracterizado por uma solução ou produto final.
