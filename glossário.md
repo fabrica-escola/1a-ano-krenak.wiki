@@ -1,1 +1,5 @@
-O que é o *nosso* **glossário**
+O que é o _nosso_ **glossário**
+
+[[neutro]]
+
+[[algoritimo]]
