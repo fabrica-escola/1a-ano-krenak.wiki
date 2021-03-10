@@ -12,4 +12,6 @@ O que é o _nosso_ **glossário**
 
 [[ descobrir ]]
 
+[[ Ailton Krenak ]]
+
 ---
