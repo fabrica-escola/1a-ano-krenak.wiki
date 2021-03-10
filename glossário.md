@@ -34,4 +34,6 @@ O que é o _nosso_ **glossário**
 
 [[paixão]]
 
+[[beleza]]
+
 ---
