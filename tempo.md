@@ -1,0 +1,1 @@
+tempo pra mim é indefinido, não é algo que se pode tocar ou controlar. é diferente para cada ser. inevitável?
