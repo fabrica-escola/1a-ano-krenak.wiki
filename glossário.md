@@ -8,6 +8,6 @@ O que é o _nosso_ **glossário**
 
 [[algoritimo]]
 
-racionalidade
+[[racionalidade]]
 
 ---
