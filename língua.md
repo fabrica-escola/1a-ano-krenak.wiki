@@ -1,0 +1,1 @@
+1. A língua é a conjunção de palavras, sons, e grafias que uma cultura ou população usa para se comunicar, 
