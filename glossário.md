@@ -22,4 +22,6 @@ O que é o _nosso_ **glossário**
 
 [[otimismo]]
 
+[[igualdade]]
+
 ---
