@@ -1,0 +1,1 @@
+Optar sempre pelo lado positivo das coisas
