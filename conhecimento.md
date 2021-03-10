@@ -1,0 +1,1 @@
+Conhecimento é a ação de conhecer/entender um  determinado assunto ou um grupo de ideias, tal que pode ser qualquer coisa independente de ser um fato, uma historia fictícia, uma crença
