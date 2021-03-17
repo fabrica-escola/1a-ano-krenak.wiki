@@ -1,0 +1,1 @@
+1. indivíduo que não é controlado nem limitado por terceiros
