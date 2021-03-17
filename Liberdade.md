@@ -1,1 +1,1 @@
-1. indivíduo que não é controlado nem limitado por terceiros
+Dentro da nossa sociedade, com tantos dados nossos sendo vendidos, registrados e portanto controlados a cada segundo, ainda podemos nos considerar livres?
