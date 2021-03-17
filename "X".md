@@ -1,0 +1,1 @@
+Na matemática o X (Também conhecido como incógnita) é um número desconhecido, mas pode em sua fórmula ser descoberto, ele não é estritamente representado pela letra x, mas é comum a utilização dessa letra,
