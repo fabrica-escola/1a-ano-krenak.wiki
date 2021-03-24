@@ -1,1 +1,1 @@
-Capacidade de aqrquitetar
+Capacidade de arquitetar!
