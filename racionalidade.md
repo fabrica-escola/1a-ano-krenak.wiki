@@ -1,0 +1,1 @@
+Capacidade de aqrquitetar
