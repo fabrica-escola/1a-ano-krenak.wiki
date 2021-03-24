@@ -1,7 +1,9 @@
 Guia de comandos, funções, e outros conceitos de Python
 
-[[size()]]
+[[size]]
 
-[[background()]]
+[[background]]
 
 [[indentação]]
+
+[[rect]]
