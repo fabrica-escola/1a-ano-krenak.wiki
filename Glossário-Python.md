@@ -1,5 +1,7 @@
-Guia de comandos de Python
+Guia de comandos, funções, e outros conceitos de Python
 
 [[size()]]
 
 [[background()]]
+
+[[indentação]]
