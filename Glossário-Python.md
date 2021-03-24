@@ -1,1 +1,0 @@
-Glossário com comandos de Python
