@@ -5,3 +5,4 @@ Bem-vindo!
 [[glossário]]
 
 [[arquivo jamboards]]
+[[Glossário Python]]
