@@ -1,0 +1,1 @@
+delimita o tamanho do quadro de desenho
