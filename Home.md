@@ -4,6 +4,6 @@ Bem-vindo!
 
 [[glossário]]
 
-[[arquivo jamboards]]
+[[arquivo jamboards e materiais das aulas]]
 
 [[Glossário Python]]
