@@ -7,3 +7,5 @@ Guia de comandos, funções, e outros conceitos de Python
 [[indentação]]
 
 [[rect]]
+
+[[print]]
