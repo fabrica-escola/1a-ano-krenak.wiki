@@ -1,0 +1,1 @@
+Quando não se apresenta quantidade quantitativa
