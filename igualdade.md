@@ -1,1 +1,1 @@
-Quando não se apresenta quantidade quantitativa
+Quando não se apresenta diferença quantitativa. Direitos iguais, estado do indivíduo diante da justiça.
