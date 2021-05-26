@@ -9,3 +9,5 @@ Guia de comandos, funções, e outros conceitos de Python
 [[rect]]
 
 [[print()]]
+
+[[line()]]
