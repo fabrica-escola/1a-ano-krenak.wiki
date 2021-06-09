@@ -11,3 +11,11 @@ Guia de comandos, funções, e outros conceitos de Python
 [[print()]]
 
 [[line()]]
+
+[[stroke()]]
+
+[[strokeWeight()]]
+
+[[fill()]]
+
+[[noFill()]]
