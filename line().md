@@ -4,8 +4,8 @@ Exemplo:
 
 **line(0, 0, 0, 0,)**
 
-Os primeiros dois espaços delimitam em que parte do quadro a linha começara,
-os dois últimos definem onde a linha termina.(são coordenadas x, y)
+Os primeiros dois espaços delimitam em que parte do quadro a linha começa,
+os dois últimos definem onde a linha termina. (são coordenadas x, y)
 
 Exemplo:
 
